@@ -1,0 +1,13 @@
+name = "Testing"
+author = "Cosmo"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ad81e0dd047a64ce17bc979eab7351e3f9a497ba73856edf649c51dd7e88d21c"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"

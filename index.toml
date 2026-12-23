@@ -1,0 +1,56 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/aquamirae.pw.toml"
+hash = "6b2f00605f505b8369f6ced252d2c6a57197a552739b229005e6911ec57f2ce0"
+metafile = true
+
+[[files]]
+file = "mods/coolrain.pw.toml"
+hash = "e0c918a024d172de2365c4d95d179aaee56a76c96596d0bafeb054051ade2df4"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
+metafile = true
+
+[[files]]
+file = "mods/fragmentum.pw.toml"
+hash = "7c5eb174940ecfba5d6641dc772eb28cb3656cbeb69eb2c135f3bbfb1553a98b"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "8b8bd0d850e997ae5c80d40b1da0d0b04fa08d64a11e6b140bad3f073c6c0434"
+metafile = true
+
+[[files]]
+file = "mods/iceberg.pw.toml"
+hash = "cbc9fd3f90f623cf2a8361e883acacabccdf64017d41f7a2448110ed7bf3ff43"
+metafile = true
+
+[[files]]
+file = "mods/legendary-tooltips.pw.toml"
+hash = "bf1904c233ebafbe5bb2a70390b0f94457d4f953d9168219f8048b83a76c8ead"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "088b085e10d07faa00102147c3eb0fd9c05a02dad7b799de228661a8ded0508d"
+metafile = true
+
+[[files]]
+file = "mods/packwiz-modpack-loader.pw.toml"
+hash = "031430fa582e0e203791ae29423241e47917962719ab79ae3be25ebb719dc8b5"
+metafile = true
+
+[[files]]
+file = "mods/philips-ruins.pw.toml"
+hash = "89113f42aaa1bb566bdc488bc41b9135caf31023faf1e240e1fc1c5a30764f39"
+metafile = true
+
+[[files]]
+file = "mods/prism-lib.pw.toml"
+hash = "478cf24d75c02422619241c8b79cf938bcf94b220474eef57bcfae17f4816dd9"
+metafile = true
