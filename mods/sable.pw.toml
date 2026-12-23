@@ -1,0 +1,13 @@
+name = "Sable"
+filename = "sable-fabric-1.21.1-2.0.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/T9PomCSv/versions/JcgnYljs/sable-fabric-1.21.1-2.0.7.jar"
+hash-format = "sha512"
+hash = "5261ae1c28a915c514d83c8298045ceb1d6c84476ad1fe8f070e9126a077f1a1688be94b3ff960881e7ab164c699d0f8b2ef5aa528485b88f573f9f2f4c41f2b"
+
+[update]
+[update.modrinth]
+mod-id = "T9PomCSv"
+version = "JcgnYljs"

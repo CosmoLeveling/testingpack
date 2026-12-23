@@ -104,3 +104,8 @@ metafile = true
 file = "mods/prism-lib.pw.toml"
 hash = "478cf24d75c02422619241c8b79cf938bcf94b220474eef57bcfae17f4816dd9"
 metafile = true
+
+[[files]]
+file = "mods/sable.pw.toml"
+hash = "db149a9c0677a8d8b81d3482c5aca6cfd8b3bc7a4cb8ad845a38e65363de9440"
+metafile = true
