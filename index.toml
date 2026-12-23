@@ -56,6 +56,11 @@ hash = "088b085e10d07faa00102147c3eb0fd9c05a02dad7b799de228661a8ded0508d"
 metafile = true
 
 [[files]]
+file = "mods/modmenu.pw.toml"
+hash = "62f164a7b7c8731436389dc1855862d1eb1fa73fd76407b0fb8d129b7b6f00a9"
+metafile = true
+
+[[files]]
 file = "mods/packwiz-modpack-loader.pw.toml"
 hash = "031430fa582e0e203791ae29423241e47917962719ab79ae3be25ebb719dc8b5"
 metafile = true
@@ -63,6 +68,11 @@ metafile = true
 [[files]]
 file = "mods/philips-ruins.pw.toml"
 hash = "89113f42aaa1bb566bdc488bc41b9135caf31023faf1e240e1fc1c5a30764f39"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "2e2c1b47b513663871e71c89a699c66ac9fcc97633f007ed064ce4410f220f5a"
 metafile = true
 
 [[files]]
