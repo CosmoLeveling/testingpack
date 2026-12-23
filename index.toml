@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "b22a258222f57e5334b40b7fd1a98354b15a8319fa3414bee664ad4ca18a4134"
+metafile = true
+
+[[files]]
 file = "mods/aquamirae.pw.toml"
 hash = "6b2f00605f505b8369f6ced252d2c6a57197a552739b229005e6911ec57f2ce0"
 metafile = true
